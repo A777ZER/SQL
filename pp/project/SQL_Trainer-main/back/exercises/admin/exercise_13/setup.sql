@@ -1,0 +1,2 @@
+CREATE TABLE students (id INTEGER PRIMARY KEY, first_name TEXT, age INTEGER, city TEXT);
+INSERT INTO students (first_name, age, city) VALUES ('Ivan', 20, 'Moscow'), ('Anna', 22, 'London'), ('Petr', 19, 'Berlin');
